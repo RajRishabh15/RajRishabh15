@@ -1,154 +1,115 @@
 <div align="center">
 
-<!-- Animated Living Identity Banner -->
-<!---->
-
-<br/>
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=800&color=00FF41&center=true&vCenter=true&random=false&width=750&height=60&lines=Hi!+I'm+rajrishabh15+%F0%9F%91%8B" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=rajrishabh15&label=PLAYER+VIEWS&color=00FF41&style=for-the-badge&labelColor=0D1117" alt="views"/>
-<img src="https://img.shields.io/github/followers/rajrishabh15?label=ALLIES&style=for-the-badge&color=00F0FF&labelColor=0D1117&logo=github" alt="followers"/>
-<img src="https://img.shields.io/github/stars/rajrishabh15?label=LOOT&style=for-the-badge&color=FF00E5&labelColor=0D1117&logo=github" alt="stars"/>
-
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · rajrishabh15</sub></p>
+<h1>Rishabh Raj</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Building useful software and sharing the work in public.</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in India</sub></p>
+<p><a href="https://github.com/rajrishabh15">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/212307818?u=07b6ecaa05aeec23ef7f46bca3476787b61ff4b8&amp;v=4" width="180" alt="Rishabh Raj GitHub avatar" />
+</td>
+</tr>
+</table>
 </div>
 
----
+<h2>What teams can evaluate quickly</h2>
 
-## 🐱 About Me
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · JavaScript · Python · HTML</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>20 repositories · 3 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>572 contributions · 94 active days</p></td>
+</tr>
+</table>
 
-<div align="center">
+<p><sub>Building useful software and sharing the work in public.</sub></p>
 
-<!---->
+<h2>Proof at a glance</h2>
 
-</div>
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>20</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>3</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>572</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>6</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
-## ⚔️ `> cat inventory.txt` — Skill Tree
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=rajrishabh15"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=rajrishabh15&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F212307818%3Fu%3D07b6ecaa05aeec23ef7f46bca3476787b61ff4b8%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=rajrishabh15&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F212307818%3Fu%3D07b6ecaa05aeec23ef7f46bca3476787b61ff4b8%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Rishabh Raj GitHub proof metrics" />
+</picture></a>
+</p>
 
-<div align="center">
+<h2>Selected work</h2>
 
-**🧠 Tech Stack**
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=rajrishabh15&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F212307818%3Fu%3D07b6ecaa05aeec23ef7f46bca3476787b61ff4b8%26v%3D4&repos=rajrishabh15%2FOneDesk%2Crajrishabh15%2FFrench_Tech%2Crajrishabh15%2FChandrayaan3%2Crajrishabh15%2FTo-Do-List-CLI-&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=rajrishabh15&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F212307818%3Fu%3D07b6ecaa05aeec23ef7f46bca3476787b61ff4b8%26v%3D4&repos=rajrishabh15%2FOneDesk%2Crajrishabh15%2FFrench_Tech%2Crajrishabh15%2FChandrayaan3%2Crajrishabh15%2FTo-Do-List-CLI-&v=recruiter-projects-1&mode=dark" width="100%" alt="Rishabh Raj selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/RajRishabh15/OneDesk">OneDesk</a></h3>
+<p>A full-stack-style productivity dashboard combining notes, tasks, a calendar, and analytics into one cohesive app. Built with React, Vite, Tailwind CS</p>
+<p><sub>JavaScript · ⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/RajRishabh15/OneDesk">Read the repository →</a></p>
+</td>
+</tr>
+</table>
 
-<img src="https://skillicons.dev/icons?i=py,c,java,js,html,css,r&theme=dark" />
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/RajRishabh15/French_Tech">French_Tech</a></h3><p>Innovative France is a high-end digital hub designed to celebrate the engineering marvels that define the French spirit of discovery. From the wide-bo</p><p><sub>HTML · ⭐ 1</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/RajRishabh15/Chandrayaan3">Chandrayaan3</a></h3><p>A dedicated website providing comprehensive insights into ISRO's Chandrayaan-3 lunar mission. Includes detailed information on launch timeline, obje</p><p><sub>HTML · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/RajRishabh15/To-Do-List-CLI-">To-Do-List-CLI-</a></h3><p>Simple command‑line To‑Do List app built with core Python only (no external libraries).</p><p><sub>Python · ⭐ 0</sub></p></td>
+</tr>
+</table>
 
-**🌐 Frameworks & Libraries**
+<h2>Technical toolkit</h2>
 
-<img src="https://skillicons.dev/icons?i=react,flask,nodejs,tailwind&theme=dark" />
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=rajrishabh15&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F212307818%3Fu%3D07b6ecaa05aeec23ef7f46bca3476787b61ff4b8%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=rajrishabh15&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F212307818%3Fu%3D07b6ecaa05aeec23ef7f46bca3476787b61ff4b8%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Rishabh Raj technology stack" />
+</picture>
+</p>
 
-<em>✏️ The tools you reach for, in a sentence.</em>
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>43% of public code</sub></td>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>21% of public code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>13% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>12% of public code</sub></td>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>7% of public code</sub></td>
+</tr>
+</table>
 
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" />
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+<h2>Consistency signal</h2>
 
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=rajrishabh15&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F212307818%3Fu%3D07b6ecaa05aeec23ef7f46bca3476787b61ff4b8%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=rajrishabh15&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F212307818%3Fu%3D07b6ecaa05aeec23ef7f46bca3476787b61ff4b8%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Rishabh Raj contribution activity" />
+</picture>
+</p>
 
+<hr />
 
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/rajrishabh15">GitHub</a></td>
+</tr>
+</table>
 
-<!-- <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /> -->
-
-</div>
-
----
-
-## 📊 `> ./stats --player=rajrishabh15`
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api?username=rajrishabh15&show_icons=true&hide_border=false&bg_color=0D1117&title_color=00FF41&icon_color=00F0FF&text_color=C9D1D9&border_color=00FF41&ring_color=FF00E5&include_all_commits=true&count_private=true&custom_title=%F0%9F%8E%AE%20PLAYER%20STATS" />
-<img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=rajrishabh15&layout=compact&hide_border=false&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9&border_color=00F0FF&langs_count=8&custom_title=%E2%9A%94%EF%B8%8F%20WEAPON%20MASTERY" />
-
-<img src="https://streak-stats.demolab.com?user=rajrishabh15&theme=dark&background=0D1117&border=00FF41&ring=FF00E5&fire=FF00E5&currStreakNum=00FF41&sideNums=00F0FF&currStreakLabel=00F0FF&sideLabels=C9D1D9&dates=8B949E&stroke=00FF41" />
-
-</div>
-
----
-
-## 🏆 `> unlock --achievements`
-
-<div align="center">
-
-<img src="https://github-trophies.vercel.app/?username=rajrishabh15&theme=matrix&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" />
-
-</div>
-
----
-
-## 📈 `> tail -f /var/log/commits.log`
-
-<div align="center">
-
-<!---->
-
-</div>
-
----
-
-## 🐍 `> ./snake.exe --eat=contributions`
-
-<div align="center">
-
-<!---->
-
-</div>
-
----
-
-## 🎯 `> cat current_quests.log`
-
-```diff
-+ [ACTIVE]    🚀 Building: FSD & UI/UX
-+ [ACTIVE]    📚 Learning: AI/ML, Deep Learning, React
-+ [ACTIVE]    💻 Grinding: DSA & Competitive Programming
-! [PENDING]   📊 Goal: Publish research in Data Science
-! [PENDING]   🌐 Shipping: Full-stack data-driven web apps
-- [LOCKED]    👑 Boss Fight: Land a dream role in FSD
-```
-
-<div align="center">
-
-| 🕹️ Stat | ▰▰▰▰▰▰▰▰▱▱ | Level |
-|:--|:--|:--|
-| 🐍 Python | `████████░░` | **80%** |
-| 📊 Data Science | `██░░░` | **20%** |
-| ⚛️ React | `██████░░░░` | **60%** |
-| 🏗️ DSA | `█████░░░` | **40%** |
-
-
-</div>
-
----
-
-## 🎧 `> now_playing --mode=focus`
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/♪_Lo--Fi_/_Synthwave_/_Focus_Beats-0D1117?style=for-the-badge&logo=spotify&logoColor=00FF41&labelColor=0D1117&color=00FF41" />
-
-</div>
-
----
-
-## 📡 `> ping --connect`
-
-<div align="center">
-
-<a href="https://github.com/rajrishabh15"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00F0FF&color=00F0FF" /></a>
-<a href="mailto:rajrish0915@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00FF41&color=00FF41" /></a>
-<a href="www.linkedin.com/in/rishabhr15"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2&color=0A66C2" /></a>
-
-
-<br/><br/>
-
-
-
-</div>
-
-<!-- badge-auto: badge-pr-1 pr1 -->
-
-<p align="center"><sub>Rishabh Raj · <a href="https://www.gitskins.com/readme-generator?template=community-night-shift-zckz">Night Shift</a> template by <a href="https://www.gitskins.com/creators/Avijit010325">@Avijit010325</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<p align="center"><sub>Rishabh Raj · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=rajrishabh15">GitSkins</a></sub></p>
